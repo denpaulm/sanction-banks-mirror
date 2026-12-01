@@ -190,6 +190,9 @@ entries are added») и объединяются. Названия в прило
 `Accept: application/xhtml+xml` + **`Accept-Language: en` (без него 400)**.
 Дату последней консолидации получать через SPARQL
 `http://publications.europa.eu/webapi/rdf/sparql` (STRSTARTS по CELEX `02014R0833`).
+⚠️ С 2026-12-01 запрос только по префиксу CELEX (с ORDER BY) не укладывается в 120 с
+(ReadTimeout) — нужен фильтр по `cdm:work_date_document`: окно год (~2 с), при пустом
+ответе 800 дней (больше минуты); 120 дней мало — консолидации бывают раз в несколько месяцев.
 **Annex III** (Art 5(1)(a)): Sberbank, VTB, Gazprombank, VEB, Rosselkhozbank;
 рядом Annex V/VI (Art 5(3)). Это источник ручных записей в `overrides/matches.json`.
 

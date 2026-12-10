@@ -393,7 +393,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14713.15",
-      "entry_name": "LLC Sibsotsbank",
+      "entry_name": "Banca Socială Comercială Regională Siberiană S.R.L.",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -495,7 +495,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14484.61",
-      "entry_name": "Banca Comercială Kuban Credit S.R.L",
+      "entry_name": "LLC Commercial Bank  Kuban Credit",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -622,7 +622,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14554.66",
-      "entry_name": "Banca Yug-invest, societate publică pe acțiuni",
+      "entry_name": "PJSC South Investbank",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -1375,7 +1375,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14503.28",
-      "entry_name": "Banca Comercială  Socială «Primsotsbank» din Primorie,  societate publică pe acțiuni",
+      "entry_name": "PJS SCBP “Primsotsbank”",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -2317,7 +2317,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14555.65",
-      "entry_name": "JSC Nokssbank",
+      "entry_name": "JSC Noxsbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -2813,7 +2813,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14709.40",
-      "entry_name": "NBD-Bank, societate publică pe acțiuni",
+      "entry_name": "PJSC “NBD-Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -5546,7 +5546,7 @@
        "eu_freeze": "2022-04-08"
       },
       "entry_id": "EU.8058.21",
-      "entry_name": "VTB Bank",
+      "entry_name": "Banque  VTB",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627",
       "types": [
@@ -6576,7 +6576,7 @@
        "eu_freeze": "2022-02-23"
       },
       "entry_id": "EU.7394.37",
-      "entry_name": "Bank Rossija",
+      "entry_name": "Banco Rossiya",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202500527&qid=1742218670627",
       "types": [
@@ -9335,7 +9335,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14477.89",
-      "entry_name": "Public Joint Stock  Company Transkapitalbank",
+      "entry_name": "TKB Bank PJSC",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -9785,7 +9785,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14621.74",
-      "entry_name": "Banca Standardul Rus S.A.",
+      "entry_name": "JSC Bank Russian Standard",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -10710,7 +10710,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14473.93",
-      "entry_name": "Public Joint Stock  Company Metalurgical  Investment Bank",
+      "entry_name": "Banca  de Investiții Metalurgice, societate  publică pe acțiuni",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -10838,7 +10838,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14534.31",
-      "entry_name": "JSC Genbank",
+      "entry_name": "Genbank S.A",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -11910,7 +11910,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14535.30",
-      "entry_name": "LOKO",
+      "entry_name": "JSC LOCKO-Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -14396,7 +14396,7 @@
        "eu_freeze": "2022-02-23"
       },
       "entry_id": "EU.7395.36",
-      "entry_name": "PROMSVYAZBANK",
+      "entry_name": "PROMSVJAZBANK",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402455",
       "types": [
@@ -17562,7 +17562,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14486.59",
-      "entry_name": "JSC SME Bank",
+      "entry_name": "JSC Russian Bank for  Small and Medium  Enterprises Suppor",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -17677,7 +17677,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14483.62",
-      "entry_name": "RSHB",
+      "entry_name": "JSC Rosselkhozbank",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -18383,7 +18383,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14673.14",
-      "entry_name": "JSC MB Bank",
+      "entry_name": "JSC Mir Business Bank",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -21012,7 +21012,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14553.67",
-      "entry_name": "JSC Bank Accept",
+      "entry_name": "Banca Accept S.A",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -25872,7 +25872,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14710.18",
-      "entry_name": "Joint Stock Company “Credit Ural Bank”",
+      "entry_name": "JSC Bank “KUB”",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -26558,7 +26558,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14623.72",
-      "entry_name": "Wildberries Bank LLC",
+      "entry_name": "WB Bank",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -27995,7 +27995,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14752.86",
-      "entry_name": "Joint-Stock Commercial Mortgage Bank „AKIBANK“ (verejná akciová spoločnosť)",
+      "entry_name": "PJSC AKIBANK",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -29194,7 +29194,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14712.16",
-      "entry_name": "JSC Almazergienbank",
+      "entry_name": "Almazergienbank S.A.",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -30077,7 +30077,7 @@
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14698.44",
-      "entry_name": "Non-Banking financial company “Mobile card” Limited",
+      "entry_name": "niebedąca bankiem instytucja finansowa „Mobile Card” Limited",
       "method": "inn",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601845",
       "types": [
@@ -33431,18 +33431,18 @@
    "USD": 80.5573,
    "date": "2026-10-31"
   },
-  "generated_at": "2026-12-10T10:03:51+00:00",
+  "generated_at": "2026-12-10T15:03:53+00:00",
   "list_dates": {
-   "EU": "FSF 2026-12-10T10:07:03.089+01:00; 833/2014 02014R0833-20261127 + 2 amend.",
+   "EU": "FSF 2026-12-10T15:54:36.135+01:00; 833/2014 02014R0833-20261127 + 2 amend.",
    "JP": "2026-11-20",
    "UK": "09/12/2026",
-   "US": "12/09/2026"
+   "US": "12/10/2026"
   },
   "list_dates_iso": {
    "EU": "2026-12-10",
    "JP": "2026-11-20",
    "UK": "2026-12-09",
-   "US": "2026-12-09"
+   "US": "2026-12-10"
   },
   "report_date": "2026-11-01"
  },

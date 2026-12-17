@@ -5,7 +5,8 @@
   "cbr_data": "CBR data as of {date}",
   "list_dates": "Lists as of: {dates}",
   "lists_checked": "Lists checked {date}",
-  "assets_estimate": "assets are estimates (form 101)"
+  "assets_estimate": "assets are estimates (form 101)",
+  "eu_incomplete": "⚠ EU: act(s) {acts} published, not yet processed — EU data may be incomplete"
  },
  "errors": {
   "load": "Failed to load data: {error}"

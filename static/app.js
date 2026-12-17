@@ -211,6 +211,9 @@ function renderStatus() {
     date: gen.toLocaleString(LOCALES[state.lang], { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }),
   }));
   parts.push(t("status.assets_estimate"));
+  // Акт ЕС уже опубликован, а текста для разбора ещё нет (meta.eu_incomplete, с 18.12.2026)
+  const inc = m.eu_incomplete || [];
+  if (inc.length) parts.unshift(t("status.eu_incomplete", { acts: inc.map((a) => a.act).join(", ") }));
   // «Мониторинг: выкл» больше не показываем: режима /watch нет, регуляторов опрашивают
   // постоянно (watch_until в датасет не попадает), строка вводила в заблуждение
   $("statusline").innerHTML = parts.map((p) => `<span class="st-part">${esc(p)}</span>`).join("");

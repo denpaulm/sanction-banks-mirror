@@ -5,7 +5,8 @@
   "cbr_data": "ロシア中銀データ基準日 {date}",
   "list_dates": "リスト更新日：{dates}",
   "lists_checked": "リスト確認 {date}",
-  "assets_estimate": "総資産は推計値（101号様式）"
+  "assets_estimate": "総資産は推計値（101号様式）",
+  "eu_incomplete": "⚠ EU：法令 {acts} が公布済み・未処理 — EUデータは不完全な可能性"
  },
  "errors": {
   "load": "データを読み込めませんでした：{error}"

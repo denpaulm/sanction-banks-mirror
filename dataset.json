@@ -1218,6 +1218,19 @@
       "types": [
        "eu_swift"
       ]
+     },
+     {
+      "dates": {
+       "eu_freeze": "2026-12-17"
+      },
+      "entry_id": "269-2829-pjsc-finstar-bank-formerly-pjsc-bank-siab",
+      "entry_name": "PJSC Finstar Bank (formerly PJSC Bank SIAB)",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2829 от 17.12.2026, № 1974 Annex I к 269/2014, ИНН 2465037737: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602829",
+      "types": [
+       "eu_freeze"
+      ]
      }
     ],
     "JP": [],
@@ -2685,6 +2698,19 @@
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
       "types": [
        "eu_swift"
+      ]
+     },
+     {
+      "dates": {
+       "eu_freeze": "2026-12-17"
+      },
+      "entry_id": "269-2829-jsc-bank-vologzhanin",
+      "entry_name": "JSC Bank Vologzhanin",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2829 от 17.12.2026, № 1972 Annex I к 269/2014, ИНН 3525030681: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602829",
+      "types": [
+       "eu_freeze"
       ]
      }
     ],
@@ -5215,6 +5241,19 @@
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
       "types": [
        "eu_swift"
+      ]
+     },
+     {
+      "dates": {
+       "eu_freeze": "2026-12-17"
+      },
+      "entry_id": "269-2829-pjsc-norvik-bank-formerly-vyatka-bank",
+      "entry_name": "PJSC Norvik Bank (formerly “Vyatka Bank”)",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2829 от 17.12.2026, № 1971 Annex I к 269/2014, ИНН 4346001485: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602829",
+      "types": [
+       "eu_freeze"
       ]
      }
     ],
@@ -10892,6 +10931,19 @@
       "types": [
        "eu_swift"
       ]
+     },
+     {
+      "dates": {
+       "eu_freeze": "2026-12-17"
+      },
+      "entry_id": "269-2829-jsc-bank-globus",
+      "entry_name": "JSC Bank Globus",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2829 от 17.12.2026, № 1970 Annex I к 269/2014, ИНН 7725038220: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602829",
+      "types": [
+       "eu_freeze"
+      ]
      }
     ],
     "JP": [],
@@ -16048,6 +16100,19 @@
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
       "types": [
        "eu_swift"
+      ]
+     },
+     {
+      "dates": {
+       "eu_freeze": "2026-12-17"
+      },
+      "entry_id": "269-2829-jsc-waybank-formerly-jsc-cb-renta-bank",
+      "entry_name": "JSC Waybank (formerly JSC CB “Renta-Bank”)",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2829 от 17.12.2026, № 1973 Annex I к 269/2014, ИНН 7744003007: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602829",
+      "types": [
+       "eu_freeze"
       ]
      }
     ],
@@ -22600,6 +22665,19 @@
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
       "types": [
        "eu_swift"
+      ]
+     },
+     {
+      "dates": {
+       "eu_freeze": "2026-12-17"
+      },
+      "entry_id": "269-2829-jsc-commercial-bank-ural-fd",
+      "entry_name": "JSC Commercial Bank Ural FD",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2829 от 17.12.2026, № 1969 Annex I к 269/2014, ИНН 5902300072: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602829",
+      "types": [
+       "eu_freeze"
       ]
      }
     ],
@@ -34259,7 +34337,7 @@
    "USD": 80.5573,
    "date": "2026-10-31"
   },
-  "generated_at": "2026-12-17T11:17:08+00:00",
+  "generated_at": "2026-12-17T11:27:10+00:00",
   "list_dates": {
    "EU": "FSF 2026-12-16T17:36:34.526+01:00 (прошлый снапшот); 833/2014 02014R0833-20261127 + 2 amend.",
    "JP": "2026-11-20",
@@ -34744,6 +34822,48 @@
     "name": "ООО Банк \"Пэйджин\"",
     "regn": 3543,
     "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-17",
+    "jurisdiction": "EU",
+    "name": "ПАО \"ФИНКОРП БАНК\"",
+    "regn": 3245,
+    "type": "eu_freeze"
+   },
+   {
+    "date": "2026-12-17",
+    "jurisdiction": "EU",
+    "name": "АО \"Банк \"Вологжанин\"",
+    "regn": 1896,
+    "type": "eu_freeze"
+   },
+   {
+    "date": "2026-12-17",
+    "jurisdiction": "EU",
+    "name": "ПАО \"Норвик Банк\"",
+    "regn": 902,
+    "type": "eu_freeze"
+   },
+   {
+    "date": "2026-12-17",
+    "jurisdiction": "EU",
+    "name": "Банк Глобус (АО)",
+    "regn": 2438,
+    "type": "eu_freeze"
+   },
+   {
+    "date": "2026-12-17",
+    "jurisdiction": "EU",
+    "name": "\"Вэйбанк\" АО",
+    "regn": 3095,
+    "type": "eu_freeze"
+   },
+   {
+    "date": "2026-12-17",
+    "jurisdiction": "EU",
+    "name": "АО КБ \"Урал ФД\"",
+    "regn": 249,
+    "type": "eu_freeze"
    }
   ],
   "total": 358

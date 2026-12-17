@@ -72,6 +72,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-commercial-bank-altaikapitalbank",
+      "entry_name": "LLC Commercial Bank “Altaikapitalbank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-llc-commercial-bank-altaikapitalbank",
@@ -288,6 +301,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-rnco-payment-center-credit-union-payment-cente",
+      "entry_name": "LLC RNCO “Payment Center” (“Credit Union Payment Center” Ltd)",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14699.43",
@@ -388,6 +414,19 @@
    "regn": 2015,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-sibsotsbank",
+      "entry_name": "LLC Sibsotsbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -849,6 +888,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-kubantorgbank",
+      "entry_name": "JSC Kubantorgbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-kb-kubantorgbank",
@@ -935,7 +987,21 @@
    "reg_date": "1990-12-03",
    "regn": 1052,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-teleport-bank",
+      "entry_name": "JSC TelePort Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [
      {
@@ -1139,7 +1205,21 @@
    "reg_date": "1995-03-27",
    "regn": 3245,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-finstar-bank",
+      "entry_name": "PJSC FINSTAR BANK",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": [
@@ -1741,6 +1821,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-stavr-bank",
+      "entry_name": "PJSC Stavr Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-pjsc-bank-stavr",
@@ -1841,6 +1934,19 @@
    "regn": 783,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-royal-credit-bank",
+      "entry_name": "JSC Royal Credit Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -2225,6 +2331,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-vladbusinessbank",
+      "entry_name": "JSC Vladbusinessbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-vladbusinessbank",
@@ -2312,6 +2431,19 @@
    "regn": 3202,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-nokssbank",
+      "entry_name": "JSC Nokssbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -2541,7 +2673,21 @@
    "reg_date": "1992-05-21",
    "regn": 1896,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-bank-vologzhanin",
+      "entry_name": "JSC Bank Vologzhanin",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": []
@@ -2808,6 +2954,19 @@
    "regn": 1966,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-nbd-bank",
+      "entry_name": "PJSC “NBD-Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -3864,6 +4023,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-guta-bank",
+      "entry_name": "JSC “GUTA-BANK”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-guta-bank",
@@ -4154,6 +4326,19 @@
    "regn": 1399,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-bank-elita",
+      "entry_name": "LLC Bank “Elita”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -4497,6 +4682,19 @@
    "regn": 2997,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-coalmetbank",
+      "entry_name": "JSC Coalmetbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -5005,7 +5203,21 @@
    "reg_date": "1990-11-22",
    "regn": 902,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-norvik-bank",
+      "entry_name": "PJSC Norvik Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": []
@@ -6024,6 +6236,19 @@
    "regn": 842,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-commercial-bank-ketovsky",
+      "entry_name": "LLC Commercial Bank “Ketovsky”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -7331,6 +7556,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-bank-aleksandrovsky",
+      "entry_name": "PJSC Bank “Aleksandrovsky”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-pjsc-bank-aleksandrovsky",
@@ -8177,6 +8415,19 @@
    "regn": 2664,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-joint-stock-commercial-bank-slavia",
+      "entry_name": "Joint Stock Commercial Bank “SLAVIA”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -9540,6 +9791,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jscb-tender-bank",
+      "entry_name": "JSCB “Tender-Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jscb-tender-bank",
@@ -10615,7 +10879,21 @@
    "reg_date": "1993-07-27",
    "regn": 2438,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-bank-globus",
+      "entry_name": "Bank GLOBUS",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": []
@@ -12252,6 +12530,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-nk-bank",
+      "entry_name": "JSC NK Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-nk-bank",
@@ -12352,6 +12643,19 @@
    "regn": 2763,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-investtorgbank",
+      "entry_name": "JSC Investtorgbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -12547,6 +12851,19 @@
    "regn": 2776,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-avtotorgbank",
+      "entry_name": "LLC Avtotorgbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -13409,6 +13726,19 @@
    "regn": 77,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-maritime-bank",
+      "entry_name": "JSC “Maritime Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -14523,6 +14853,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-commercial-bank-sinko-bank",
+      "entry_name": "LLC Commercial Bank “SINKO-BANK”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-llc-commercial-bank-sinko-bank",
@@ -14779,6 +15122,19 @@
    "regn": 2905,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-commercial-bank-kremlyovsky",
+      "entry_name": "LLC Commercial Bank “Kremlyovsky”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -15186,6 +15542,19 @@
    "regn": 3124,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-ns-bank",
+      "entry_name": "JSC NS Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -15667,7 +16036,21 @@
    "reg_date": "1994-09-22",
    "regn": 3095,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-waybank-jsc",
+      "entry_name": "Waybank JSC",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": [
@@ -15928,6 +16311,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-rusuniversalbank",
+      "entry_name": "LLC Rusuniversalbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-llc-rusuniversalbank",
@@ -16028,6 +16424,19 @@
    "regn": 3099,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-russian-financial-corporation-bank",
+      "entry_name": "JSC Russian Financial Corporation Bank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -18495,6 +18904,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-rusnarbank",
+      "entry_name": "JSC RUSNARBANK",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-rusnarbank",
@@ -18786,6 +19208,19 @@
    "regn": 3416,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-unifondbank",
+      "entry_name": "LLC “Unifondbank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -20399,6 +20834,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-alef-bank",
+      "entry_name": "JSC “Alef-Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-alef-bank",
@@ -21456,6 +21904,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-bank-orenburg",
+      "entry_name": "JSC Bank ORENBURG",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14705.44",
@@ -21556,6 +22017,19 @@
    "regn": 702,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-nico-bank",
+      "entry_name": "PJSC “NICO-BANK”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -21761,6 +22235,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-inbank",
+      "entry_name": "LLC “Inbank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-llc-inbank",
@@ -21848,6 +22335,19 @@
    "regn": 609,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-bank-kuznetsky",
+      "entry_name": "PJSC Bank Kuznetsky",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -22088,7 +22588,21 @@
    "reg_date": "1991-12-27",
    "regn": 249,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-bank-ural-fd",
+      "entry_name": "Bank Ural FD",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": [
@@ -22981,6 +23495,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-commercial-bank-selmashbank",
+      "entry_name": "PJSC Commercial Bank “Selmashbank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-pjsc-selmashbank",
@@ -23143,7 +23670,21 @@
    "reg_date": "1994-04-19",
    "regn": 2796,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-commercial-bank-vyatich",
+      "entry_name": "JSC Commercial Bank “Vyatich”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [
      {
@@ -23233,6 +23774,19 @@
    "regn": 212,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-prio-vneshtorgbank",
+      "entry_name": "PJSC Prio-Vneshtorgbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -23335,6 +23889,19 @@
    "regn": 330,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-bank-saratov",
+      "entry_name": "LLC Bank “Saratov”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -23578,6 +24145,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-bank-agroros",
+      "entry_name": "JSC Bank Agroros",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14747.15",
@@ -23693,6 +24273,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-svoi-bank",
+      "entry_name": "JSC “Svoi Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-svoi-bank-formerly-gazneftbank",
@@ -23780,6 +24373,19 @@
    "regn": 1319,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-econombank",
+      "entry_name": "JSC Econombank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-07-23"
@@ -23882,6 +24488,19 @@
    "regn": 857,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-dolinsk-bank",
+      "entry_name": "JSC “Dolinsk Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -24288,6 +24907,19 @@
    "regn": 3161,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-kontur-bank",
+      "entry_name": "PJSC “Kontur.Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -24864,6 +25496,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-pervouralskbank",
+      "entry_name": "JSC Pervouralskbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-pervouralskbank",
@@ -25255,6 +25900,19 @@
    "regn": 2995,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-commercial-bank-stroylesbank",
+      "entry_name": "LLC Commercial Bank “Stroylesbank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -25984,6 +26642,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-bank-snezhinskiy",
+      "entry_name": "JSC Bank Snezhinskiy",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-jsc-bank-snezhinskiy",
@@ -26668,6 +27339,19 @@
    "regn": 665,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-commercial-bank-gaztransbank",
+      "entry_name": "LLC Commercial Bank “Gaztransbank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -27623,6 +28307,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-kamkombank",
+      "entry_name": "LLC “Kamkombank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-llc-kamkombank",
@@ -27992,6 +28689,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-pjsc-akibank",
+      "entry_name": "PJSC AKIBANK",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14752.86",
@@ -28105,6 +28815,19 @@
    "regn": 1581,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-timer-bank",
+      "entry_name": "JSC “Timer Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -28373,6 +29096,19 @@
    "regn": 817,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-bank-zarechye",
+      "entry_name": "JSC Bank “Zarechye”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -28785,6 +29521,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-the-bank-of-kazan",
+      "entry_name": "LLC “The Bank of Kazan”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-11-16"
       },
       "entry_id": "269-2574-llc-the-bank-of-kazan",
@@ -29191,6 +29940,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-almazergienbank",
+      "entry_name": "JSC Almazergienbank",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14712.16",
@@ -29595,6 +30357,19 @@
    "regn": 3510,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-nko-yoomoney",
+      "entry_name": "LLC NKO “YooMoney”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -30074,6 +30849,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-mobile-card-non-banking-financial-company-mobi",
+      "entry_name": "LLC “Mobile Card” (Non-Banking financial company “Mobile card” Limited)",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2026-07-23"
       },
       "entry_id": "EU.14698.44",
@@ -30412,6 +31200,19 @@
     "EU": [
      {
       "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-jsc-black-sea-development-and-reconstruction-bank",
+      "entry_name": "JSC “Black Sea Development and Reconstruction Bank”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
+     {
+      "dates": {
        "eu_freeze": "2025-02-24"
       },
       "entry_id": "EU.12741.45",
@@ -30729,7 +31530,21 @@
    "reg_date": "2016-03-09",
    "regn": 3533,
    "sanctions": {
-    "EU": [],
+    "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-eleksir-nco",
+      "entry_name": "LLC “ELEKSIR NCO”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     }
+    ],
     "JP": [],
     "UK": [],
     "US": []
@@ -31290,6 +32105,19 @@
    "regn": 3543,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_swift": "2026-12-18"
+      },
+      "entry_id": "833-XIV-llc-bank-paygine",
+      "entry_name": "LLC Bank “Paygine”",
+      "method": "manual",
+      "note": "Регламент (EU) 2026/2846 от 17.12.2026, Annex III → Annex XIV к 833/2014: внесено вручную по PDF Official Journal, в CELLAR и RSS акта ещё нет",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602846",
+      "types": [
+       "eu_swift"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -33431,7 +34259,7 @@
    "USD": 80.5573,
    "date": "2026-10-31"
   },
-  "generated_at": "2026-12-17T11:07:08+00:00",
+  "generated_at": "2026-12-17T11:17:08+00:00",
   "list_dates": {
    "EU": "FSF 2026-12-16T17:36:34.526+01:00 (прошлый снапшот); 833/2014 02014R0833-20261127 + 2 amend.",
    "JP": "2026-11-20",
@@ -33452,15 +34280,15 @@
    "count": 11
   },
   "any_sanctions": {
-   "assets_share": 0.9608,
-   "count": 173
+   "assets_share": 0.961,
+   "count": 177
   },
   "banks": 301,
   "nko": 57,
   "per_jurisdiction": {
    "EU": {
-    "assets_share": 0.8831,
-    "count": 154
+    "assets_share": 0.8835,
+    "count": 163
    },
    "JP": {
     "assets_share": 0.783,
@@ -33475,7 +34303,449 @@
     "count": 107
    }
   },
-  "recent_30d": [],
+  "recent_30d": [
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО КБ \"Алтайкапиталбанк\"",
+    "regn": 2659,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "РНКО \"Платежный Центр\" (ООО)",
+    "regn": 3166,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "\"СИБСОЦБАНК\" ООО",
+    "regn": 2015,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Кубаньторгбанк\"",
+    "regn": 478,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО «ТелеПорт Банк»",
+    "regn": 1052,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"ФИНКОРП БАНК\"",
+    "regn": 3245,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"Банк Ставр\"",
+    "regn": 1288,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Роял Кредит Банк\"",
+    "regn": 783,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"ВЛАДБИЗНЕСБАНК\"",
+    "regn": 903,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО НОКССБАНК",
+    "regn": 3202,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Банк \"Вологжанин\"",
+    "regn": 1896,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"НБД-Банк\"",
+    "regn": 1966,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"ГУТА-БАНК\"",
+    "regn": 256,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО банк \"Элита\"",
+    "regn": 1399,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Углеметбанк\"",
+    "regn": 2997,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"Норвик Банк\"",
+    "regn": 902,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО КБ \"Кетовский\"",
+    "regn": 842,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО Банк \"АЛЕКСАНДРОВСКИЙ\"",
+    "regn": 53,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АКБ \"СЛАВИЯ\" (АО)",
+    "regn": 2664,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АКБ \"ТЕНДЕР-БАНК\" (АО)",
+    "regn": 2252,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "Банк Глобус (АО)",
+    "regn": 2438,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"НК Банк\"",
+    "regn": 2755,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ИНВЕСТТОРГБАНК АО",
+    "regn": 2763,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО \"АТБ\" Банк",
+    "regn": 2776,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "МОРСКОЙ БАНК (АО)",
+    "regn": 77,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО КБ \"СИНКО-БАНК\"",
+    "regn": 2838,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "\"Банк Кремлевский\" ООО",
+    "regn": 2905,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"НС Банк\"",
+    "regn": 3124,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "\"Вэйбанк\" АО",
+    "regn": 3095,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "\"Русьуниверсалбанк\" (ООО)",
+    "regn": 3293,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"РФК-банк\"",
+    "regn": 3099,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО КБ \"РУСНАРБАНК\"",
+    "regn": 3403,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО \"Унифондбанк\"",
+    "regn": 3416,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО АКБ \"Алеф-Банк\"",
+    "regn": 2119,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"БАНК ОРЕНБУРГ\"",
+    "regn": 3269,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"НИКО-БАНК\"",
+    "regn": 702,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО \"Инбанк\"",
+    "regn": 1829,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО Банк \"Кузнецкий\"",
+    "regn": 609,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО КБ \"Урал ФД\"",
+    "regn": 249,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО КБ \"Сельмашбанк\"",
+    "regn": 106,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "Банк \"Вятич\" (АО)",
+    "regn": 2796,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "Прио-Внешторгбанк (ПАО)",
+    "regn": 212,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО Банк \"Саратов\"",
+    "regn": 330,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "(АО \"Банк \"Агророс\")",
+    "regn": 2860,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Свой Банк\"",
+    "regn": 3223,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Экономбанк\"",
+    "regn": 1319,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "КБ \"Долинск\" (АО)",
+    "regn": 857,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"Контур.Банк\"",
+    "regn": 3161,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"ПЕРВОУРАЛЬСКБАНК\"",
+    "regn": 965,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "КБ \"СТРОЙЛЕСБАНК\" (ООО)",
+    "regn": 2995,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "Банк \"Снежинский\" АО",
+    "regn": 1376,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО КБ \"ГТ банк\"",
+    "regn": 665,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО \"Камкомбанк\"",
+    "regn": 438,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ПАО \"АКИБАНК\"",
+    "regn": 2587,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Тимер Банк\"",
+    "regn": 1581,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "\"Банк Заречье\" (АО)",
+    "regn": 817,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО КБЭР \"Банк Казани\"",
+    "regn": 708,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АКБ \"Алмазэргиэнбанк\" АО",
+    "regn": 2602,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО НКО \"ЮМани\"",
+    "regn": 3510,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО НКО \"Мобильная карта\"",
+    "regn": 3522,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "АО \"Банк ЧБРР\"",
+    "regn": 3527,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО \"НКО \"ЭЛЕКСИР\"",
+    "regn": 3533,
+    "type": "eu_swift"
+   },
+   {
+    "date": "2026-12-18",
+    "jurisdiction": "EU",
+    "name": "ООО Банк \"Пэйджин\"",
+    "regn": 3543,
+    "type": "eu_swift"
+   }
+  ],
   "total": 358
  }
 }

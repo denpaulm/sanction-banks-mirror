@@ -24,6 +24,7 @@
   "assets_share": "資産の{pct}",
   "more": "その他の切り口",
   "recent30": "直近30日の新規指定",
+  "eu_terms": "EU：今後の期日",
   "foreign_any": "外資系",
   "foreign_jp": "日系",
   "foreign_cn": "中国系",
@@ -65,7 +66,14 @@
   "designated": "指定日",
   "sanctions_block": "制裁",
   "clean_jur": "なし",
-  "foreign_group": "親グループ"
+  "foreign_group": "親グループ",
+  "applies_from": "適用開始日",
+  "applies_future": "{badge}：{date}から適用（現時点では適用前）",
+  "act": "規則{act}（{date}付）により指定",
+  "act_nodate": "規則{act}により指定",
+  "wind_down": "移行期間：専門的金融メッセージサービスの終了に必要な取引は{date}まで認められる",
+  "wind_down_5ad": "移行期間：専門的金融メッセージサービス及び当該事業者との取引関係の終了に必要な取引は{date}まで認められる",
+  "review": "欧州委員会は{date}までに、指定を維持すべきかどうかの評価を理事会に報告する"
  },
  "lic_types": {
   "Банк с универсальной лицензией": "銀行（ユニバーサルライセンス）",
@@ -122,6 +130,10 @@
   "eu_swift": {
    "badge": "TranBan",
    "desc": "EU：取引禁止（規則833/2014第5h条。当初はSWIFT遮断、その後拡大）"
+  },
+  "eu_5ad": {
+   "badge": "TranBan",
+   "desc": "EU：制裁の目的を損なう事業者との取引禁止（規則833/2014第5ad条、附属書XLV）"
   }
  },
  "footer": {

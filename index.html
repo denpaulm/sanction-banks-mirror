@@ -9,7 +9,9 @@
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="./static/favicon.svg" type="image/svg+xml">
   <title>Санкционный дашборд · Банки РФ</title>
-  <link rel="stylesheet" href="./static/styles.css">
+  <!-- ?v= — версия статики: менять при правке app.js, styles.css или словарей i18n (словарь
+       app.js грузит с той же версией), иначе браузер возьмёт старые файлы из кэша -->
+  <link rel="stylesheet" href="./static/styles.css?v=20261221">
 </head>
 <body>
   <header class="topbar">
@@ -61,6 +63,6 @@
   </footer>
 
   <div class="tooltip" id="tooltip" hidden></div>
-  <script type="module" src="./static/app.js"></script>
+  <script type="module" src="./static/app.js?v=20261221"></script>
 </body>
 </html>

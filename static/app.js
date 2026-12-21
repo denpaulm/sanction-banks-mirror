@@ -6,6 +6,7 @@ const FLAGS = { US: "🇺🇸", EU: "🇪🇺", UK: "🇬🇧", JP: "🇯🇵" }
 const BADGE_COLOR = {
   sdn: "b-red",
   eu_freeze: "b-orange", uk_freeze: "b-orange", jp_freeze: "b-orange", eu_swift: "b-orange",
+  eu_5ad: "b-orange",
   ssi: "b-amber", capta: "b-amber", eu_capital: "b-amber",
   uk_invban: "b-amber", jp_capital: "b-amber",
 };
@@ -32,7 +33,7 @@ const state = {
   lang: stored("sb_lang", LOCALES, "ru"),
   currency: stored("sb_cur", CUR_SYMBOL, "RUB"),
   sort: { key: "assets", dir: -1 },
-  filter: null,          // null | US | EU | UK | JP | any | all4 | recent30
+  filter: null,          // null | US | EU | UK | JP | any | all4 | recent30 | eu_terms | foreign_*
   query: "",
   hideNko: false,
   openRegn: null,
@@ -97,6 +98,24 @@ function fmtPct(x) {
 const fmtDate = (iso) => iso ? iso.slice(8, 10) + "." + iso.slice(5, 7) + "." + iso.slice(0, 4) : "";
 const fmtMMYY = (iso) => iso ? iso.slice(5, 7) + "." + iso.slice(2, 4) : "";
 
+// Сегодня по часам посетителя (YYYY-MM-DD): мера с датой позже — ещё не действует
+function todayIso() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+// Сроки ЕС впереди: мера ещё не действует, идёт переходный период или ждут доклада Еврокомиссии
+// (поле terms — из текста акта, см. app/pipeline/eu833.py). На главном экране их нет —
+// только фильтр в «Ещё разрезы» и строки в карточке банка.
+function euTermsAhead(b) {
+  const today = todayIso();
+  return b.sanctions.EU.some((s) => {
+    const tm = s.terms || {};
+    return Object.values(s.dates || {}).some((d) => d && d > today) ||
+      (tm.wind_down && tm.wind_down >= today) || (tm.review && tm.review >= today);
+  });
+}
+
 function bankName(b) {
   return state.lang === "ru" ? b.name : (b.name_en || b.name);
 }
@@ -128,7 +147,8 @@ function visibleBanks() {
     else if (state.filter === "recent30") {
       const rs = recentRegns();
       list = list.filter((b) => rs.has(b.regn));
-    } else if (state.filter === "foreign_any") list = list.filter((b) => b.foreign);
+    } else if (state.filter === "eu_terms") list = list.filter(euTermsAhead);
+    else if (state.filter === "foreign_any") list = list.filter((b) => b.foreign);
     else if (state.filter.startsWith("foreign_"))
       list = list.filter((b) => b.foreign?.region === state.filter.slice(8).toUpperCase());
     else list = list.filter((b) => sanctioned(b, state.filter));
@@ -246,6 +266,7 @@ function renderCards() {
   const fCount = (pred) => state.data.banks.filter(pred).length;
   const chips = [
     ["recent30", `${t("cards.recent30")} · ${n}`],
+    ["eu_terms", `${t("cards.eu_terms")} · ${fCount(euTermsAhead)}`],
     ["foreign_any", `${t("cards.foreign_any")} · ${fCount((b) => b.foreign)}`],
     ["foreign_jp", `${t("cards.foreign_jp")} · ${fCount((b) => b.foreign?.region === "JP")}`],
     ["foreign_cn", `${t("cards.foreign_cn")} · ${fCount((b) => b.foreign?.region === "CN")}`],
@@ -281,15 +302,25 @@ function renderHead() {
 function badgeHtml(b, jur) {
   const ss = b.sanctions[jur];
   if (!ss.length) return `<span class="clean-cell">·</span>`;
-  const seen = new Set();
-  const parts = [];
+  // Один бейдж на подпись: TranBan — и ст. 5h (eu_swift), и ст. 5ad (eu_5ad). Подсказка — по
+  // записи с самой ранней датой; мера, у которой все даты позже сегодня, ещё не действует —
+  // контурный бейдж без даты (срок — в подсказке и карточке банка)
+  const today = todayIso();
+  const byLabel = new Map();
   ss.forEach((s, si) => {
     for (const tp of s.types) {
-      if (seen.has(tp)) continue;
-      seen.add(tp);
-      parts.push(`<span class="badge ${badgeClass(tp)}" data-regn="${esc(b.regn)}" data-jur="${jur}" data-si="${si}" data-type="${esc(tp)}">${esc(t("types." + tp + ".badge"))}</span>`);
+      const label = t("types." + tp + ".badge");
+      const d = (s.dates || {})[tp] || "";
+      const cur = byLabel.get(label);
+      if (!cur) byLabel.set(label, { si, tp, d, future: !!d && d > today });
+      else {
+        cur.future = cur.future && !!d && d > today;
+        if (d && (!cur.d || d < cur.d)) Object.assign(cur, { si, tp, d });
+      }
     }
   });
+  const parts = [...byLabel].map(([label, x]) =>
+    `<span class="badge ${badgeClass(x.tp)}${x.future ? " badge-future" : ""}" data-regn="${esc(b.regn)}" data-jur="${jur}" data-si="${x.si}" data-type="${esc(x.tp)}">${esc(label)}</span>`);
   return `<div class="badges">${parts.join("")}</div>`;
 }
 
@@ -358,17 +389,34 @@ function detailHtml(b) {
     sanc = JURS.map((j) => {
       const ss = b.sanctions[j];
       const entries = ss.length ? ss.map((s) => {
-        const badges = s.types.map((tp) =>
-          `<span class="badge ${badgeClass(tp)}">${esc(t("types." + tp + ".badge"))}</span>`).join(" ");
-        const dates = Object.entries(s.dates || {}).filter(([, d]) => d)
+        const today = todayIso();
+        const badges = s.types.map((tp) => {
+          const future = (s.dates || {})[tp] > today ? " badge-future" : "";
+          return `<span class="badge ${badgeClass(tp)}${future}">${esc(t("types." + tp + ".badge"))}</span>`;
+        }).join(" ");
+        const dated = Object.entries(s.dates || {}).filter(([, d]) => d);
+        const dates = dated.filter(([, d]) => d <= today)
           .map(([tp, d]) => `${t("types." + tp + ".badge")}: ${fmtDate(d)}`).join(", ");
+        const ahead = dated.filter(([, d]) => d > today);
         const meta = [esc(`${t("detail.method")}: ${t("methods." + s.method)}`)];
         if (dates) meta.push(esc(`${t("detail.designated")}: ${dates}`));
         const link = linkHtml(s.source_url, t("detail.entry_link"));
         if (link) meta.push(link);
         if (s.superseded_by) meta.push(esc(t("detail.superseded")));
+        // сроки из текста акта ЕС: отдельной строкой под записью, только в карточке
+        const tm = s.terms || {};
+        const terms = [];
+        for (const [tp, d] of ahead)
+          terms.push(t("detail.applies_future", { badge: t("types." + tp + ".badge"), date: fmtDate(d) }));
+        if (tm.act) terms.push(tm.act_date ? t("detail.act", { act: tm.act, date: fmtDate(tm.act_date) })
+          : t("detail.act_nodate", { act: tm.act }));
+        if (tm.wind_down) terms.push(t(s.types.includes("eu_5ad") ? "detail.wind_down_5ad" : "detail.wind_down",
+          { date: fmtDate(tm.wind_down) }));
+        if (tm.review) terms.push(t("detail.review", { date: fmtDate(tm.review) }));
+        const termsHtml = terms.length
+          ? `<div class="terms">${terms.map((x) => `<div>${esc(x)}</div>`).join("")}</div>` : "";
         return `<div class="jur-entry">${badges} ${esc(s.entry_name || s.entry_id)}
-          <span class="meta"> · ${meta.join(" · ")}</span></div>`;
+          <span class="meta"> · ${meta.join(" · ")}</span>${termsHtml}</div>`;
       }).join("") : `<span class="meta clean-jur">${esc(t("detail.clean_jur"))}</span>`;
       return `<div class="jur-block"><span class="jur-name">${FLAGS[j]} ${j}</span>${entries}</div>`;
     }).join("");
@@ -420,8 +468,9 @@ function showTooltip(el) {
   const date = (s.dates || {})[tp];
   const tt = $("tooltip");
   const link = linkHtml(s.source_url, t("detail.entry_link"));
+  const dateLabel = date && date > todayIso() ? t("detail.applies_from") : t("detail.designated") + ":";
   tt.innerHTML = `<div><b>${esc(t("types." + tp + ".badge"))}</b> — ${esc(t("types." + tp + ".desc"))}</div>
-    ${date ? `<div class="tt-date">${esc(t("detail.designated"))}: ${esc(fmtDate(date))}</div>` : ""}
+    ${date ? `<div class="tt-date">${esc(dateLabel)} ${esc(fmtDate(date))}</div>` : ""}
     ${link ? `<div>${link}</div>` : ""}`;
   tt.hidden = false;
   const r = el.getBoundingClientRect();
@@ -507,8 +556,12 @@ function bind() {
 
 /* ── старт ──────────────────────────────────────────────── */
 
+// Версия статики из адреса самого скрипта (index.html: app.js?v=…) — словарь грузится с той же:
+// старый словарь из кэша браузера при новом коде показал бы ключи вместо подписей
+const ASSET_V = new URL(import.meta.url).search;
+
 async function loadDict() {
-  const res = await fetch(`./static/i18n/${state.lang}.json`);
+  const res = await fetch(`./static/i18n/${state.lang}.json${ASSET_V}`);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   state.dict = await res.json();
 }

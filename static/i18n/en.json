@@ -24,6 +24,7 @@
   "assets_share": "{pct} of assets",
   "more": "More views",
   "recent30": "New in 30 days",
+  "eu_terms": "EU: upcoming dates",
   "foreign_any": "Foreign-owned",
   "foreign_jp": "Japanese",
   "foreign_cn": "Chinese",
@@ -65,7 +66,14 @@
   "designated": "designated",
   "sanctions_block": "Sanctions",
   "clean_jur": "none",
-  "foreign_group": "Parent group"
+  "foreign_group": "Parent group",
+  "applies_from": "applies from",
+  "applies_future": "{badge}: applies from {date}, not yet in force",
+  "act": "listed by Regulation (EU) {act} of {date}",
+  "act_nodate": "listed by Regulation (EU) {act}",
+  "wind_down": "wind-down: transactions necessary to terminate specialised financial messaging services permitted until {date}",
+  "wind_down_5ad": "wind-down: transactions necessary to terminate specialised financial messaging services and the relationship with the entity permitted until {date}",
+  "review": "Commission to report to the Council on whether to maintain the listing by {date}"
  },
  "lic_types": {
   "Банк с универсальной лицензией": "Bank with a universal licence",
@@ -122,6 +130,10 @@
   "eu_swift": {
    "badge": "TranBan",
    "desc": "EU: transaction ban — all transactions prohibited (Art. 5h, Reg. 833/2014; originally a SWIFT ban, later broadened)"
+  },
+  "eu_5ad": {
+   "badge": "TranBan",
+   "desc": "EU: transaction ban on entities frustrating the sanctions (Art. 5ad, Reg. 833/2014, Annex XLV)"
   }
  },
  "footer": {

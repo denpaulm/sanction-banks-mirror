@@ -78,6 +78,11 @@
       "entry_name": "LLC Commercial Bank “Altaikapitalbank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -191,6 +196,10 @@
       "entry_name": "Joint Stock Company Commercial Bank Modulbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -307,6 +316,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -433,6 +447,11 @@
       "entry_name": "LLC Sibsotsbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -650,6 +669,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -892,6 +915,11 @@
       "entry_name": "JSC Kubantorgbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -993,6 +1021,11 @@
       "entry_name": "JSC TelePort Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -1210,6 +1243,11 @@
       "entry_name": "PJSC FINSTAR BANK",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -1325,6 +1363,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -1834,6 +1876,11 @@
       "entry_name": "PJSC Stavr Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -1960,6 +2007,11 @@
       "entry_name": "JSC Royal Credit Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -2228,6 +2280,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -2343,6 +2399,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -2456,6 +2517,11 @@
       "entry_name": "JSC Nokssbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -2686,6 +2752,11 @@
       "entry_name": "JSC Bank Vologzhanin",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -2799,6 +2870,10 @@
       "entry_name": "Joint Stock Company Koshelev-Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -2989,6 +3064,11 @@
       "entry_name": "PJSC “NBD-Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -3585,6 +3665,10 @@
       "entry_name": "Joint Stock Company Realist Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -4043,6 +4127,11 @@
       "entry_name": "JSC “GUTA-BANK”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -4169,6 +4258,10 @@
       "entry_name": "Joint Stock Company Gazenergobank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -4347,6 +4440,11 @@
       "entry_name": "LLC Bank “Elita”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -4440,6 +4538,23 @@
    "regn": 1329,
    "sanctions": {
     "EU": [
+     {
+      "dates": {
+       "eu_5ad": "2027-06-19"
+      },
+      "entry_id": "833-XLV-jsc-solid-bank",
+      "entry_name": "JSC Solid Bank",
+      "method": "name_exact",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "review": "2027-05-19"
+      },
+      "types": [
+       "eu_5ad"
+      ]
+     },
      {
       "dates": {
        "eu_freeze": "2026-11-16"
@@ -4714,6 +4829,11 @@
       "entry_name": "JSC Coalmetbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -5223,6 +5343,11 @@
       "entry_name": "PJSC Norvik Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -5949,6 +6074,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -6267,6 +6396,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -6610,6 +6744,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -7147,6 +7285,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -7585,6 +7727,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -7903,6 +8050,10 @@
       "entry_name": "Joint Stock Company SPB Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -8445,6 +8596,11 @@
       "entry_name": "Joint Stock Commercial Bank “SLAVIA”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -8571,6 +8727,10 @@
       "entry_name": "Joint Stock Commercial RosDorBank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -9598,6 +9758,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -9818,6 +9982,11 @@
       "entry_name": "JSCB “Tender-Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -10342,6 +10511,10 @@
       "entry_name": "Joint Stock Company Ingo Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -10908,6 +11081,11 @@
       "entry_name": "Bank GLOBUS",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -11451,6 +11629,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -11797,6 +11979,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -12567,6 +12753,11 @@
       "entry_name": "JSC NK Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -12693,6 +12884,11 @@
       "entry_name": "JSC Investtorgbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -12889,6 +13085,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -13586,6 +13787,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 Annex XIV: Банк ИПБ (Интерпрогрессбанк); аудит 2026-11-17, подтверждено модератором 2026-11-17",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -13763,6 +13968,11 @@
       "entry_name": "JSC “Maritime Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -14887,6 +15097,11 @@
       "entry_name": "LLC Commercial Bank “SINKO-BANK”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -15158,6 +15373,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -15577,6 +15797,11 @@
       "entry_name": "JSC NS Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -16071,6 +16296,11 @@
       "entry_name": "Waybank JSC",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -16354,6 +16584,11 @@
       "entry_name": "LLC Rusuniversalbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -16468,6 +16703,11 @@
       "entry_name": "JSC Russian Financial Corporation Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -18301,6 +18541,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -18503,6 +18747,10 @@
       "entry_name": "Commercial Bank Moskommertsbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -18606,6 +18854,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -18945,6 +19197,11 @@
       "entry_name": "JSC RUSNARBANK",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -19123,6 +19380,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -19250,6 +19511,11 @@
       "entry_name": "LLC “Unifondbank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -20078,6 +20344,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -20772,6 +21042,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -20873,6 +21147,11 @@
       "entry_name": "JSC “Alef-Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -21483,6 +21762,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -21739,6 +22022,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -21954,6 +22241,11 @@
       "entry_name": "JSC Bank ORENBURG",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -22057,6 +22349,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -22170,6 +22467,10 @@
       "entry_name": "Joint Stock Commercial Bank Forshtadt",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -22272,6 +22573,11 @@
       "entry_name": "LLC “Inbank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -22374,6 +22680,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -22627,6 +22938,11 @@
       "entry_name": "Bank Ural FD",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -23415,6 +23731,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -23542,6 +23862,11 @@
       "entry_name": "PJSC Commercial Bank “Selmashbank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -23719,6 +24044,11 @@
       "entry_name": "JSC Commercial Bank “Vyatich”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -23833,6 +24163,11 @@
       "entry_name": "PJSC Prio-Vneshtorgbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -23935,6 +24270,11 @@
       "entry_name": "LLC Bank “Saratov”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -24200,6 +24540,11 @@
       "entry_name": "JSC Bank Agroros",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -24315,6 +24660,11 @@
       "entry_name": "JSC “Svoi Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -24417,6 +24767,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -24532,6 +24887,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -24848,6 +25208,10 @@
       "entry_name": "Limited Liability Company Cifra Bank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -24950,6 +25314,11 @@
       "entry_name": "PJSC “Kontur.Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -25536,6 +25905,11 @@
       "entry_name": "JSC Pervouralskbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -25941,6 +26315,11 @@
       "entry_name": "LLC Commercial Bank “Stroylesbank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -26553,6 +26932,10 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014 (бэкфилл 27.07.2026): перевод/бренд в приложении не сопоставляется с реестровым названием автоматически",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -26680,6 +27063,11 @@
       "entry_name": "JSC Bank Snezhinskiy",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -26983,6 +27371,10 @@
       "entry_name": "Public Joint Stock Company Chelindbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -27379,6 +27771,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -28344,6 +28741,11 @@
       "entry_name": "LLC “Kamkombank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -28737,6 +29139,11 @@
       "entry_name": "PJSC AKIBANK",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -28852,6 +29259,11 @@
       "entry_name": "JSC “Timer Bank”",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -29133,6 +29545,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -29440,6 +29857,10 @@
       "entry_name": "Joint Stock Company Commercial Bank Energobank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -29556,6 +29977,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -29784,6 +30210,10 @@
       "entry_name": "Joint Stock Company Databank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -29986,6 +30416,11 @@
       "entry_name": "JSC Almazergienbank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -30393,6 +30828,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -30883,6 +31323,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -31234,6 +31679,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -31374,6 +31824,10 @@
       "entry_name": "Limited Liability Company CMRBank",
       "method": "name_exact",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0833",
+      "terms": {
+       "act": "2026/1848",
+       "act_date": "2026-07-23"
+      },
       "types": [
        "eu_swift"
       ]
@@ -31567,6 +32021,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -32141,6 +32600,11 @@
       "method": "manual",
       "note": "Ручной матч Reg.833/2014, акт (EU) 2026/2846 от 17.12.2026: название в приложении автоматически не сопоставляется с реестровым; виды мер и даты — из разобранного акта (18.12.2026)",
       "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2846",
+      "terms": {
+       "act": "2026/2846",
+       "act_date": "2026-12-17",
+       "wind_down": "2027-01-07"
+      },
       "types": [
        "eu_swift"
       ]
@@ -34287,7 +34751,7 @@
    "USD": 80.5573,
    "date": "2026-10-31"
   },
-  "generated_at": "2026-12-21T07:47:22+00:00",
+  "generated_at": "2026-12-21T08:22:45+00:00",
   "list_dates": {
    "EU": "FSF 2026-12-16T17:36:34.526+01:00 (прошлый снапшот); 833/2014 02014R0833-20261127 + 3 amend.",
    "JP": "2026-11-20",
@@ -34332,6 +34796,13 @@
    }
   },
   "recent_30d": [
+   {
+    "date": "2027-06-19",
+    "jurisdiction": "EU",
+    "name": "АО \"Солид Банк\"",
+    "regn": 1329,
+    "type": "eu_5ad"
+   },
    {
     "date": "2026-12-18",
     "jurisdiction": "EU",

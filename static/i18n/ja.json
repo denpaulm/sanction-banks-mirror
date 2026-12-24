@@ -56,7 +56,7 @@
   "lic_type": "免許区分",
   "address": "所在地",
   "fin_block": "財務データ",
-  "assets_note": "総資産：中銀101号様式による純資産推計（基準日 {date}、方法論はSOURCES.md）",
+  "assets_note": "総資産：中銀101号様式による純資産推計（基準日 {date}、詳細はページ下部の「データソース」）",
   "capital_note": "自己資本：中銀123号様式（バーゼルIII）合計（基準日 {date}）",
   "fin_source": "中銀の機関カード →",
   "no_sanctions": "4法域いずれの制裁対象でもありません",
@@ -138,7 +138,7 @@
  },
  "footer": {
   "disclaimer": "情報提供ツールであり、法的助言ではありません。",
-  "sources": "データソース"
+  "sources": "データソースと免責事項"
  },
  "units": {
   "bln": "十億"

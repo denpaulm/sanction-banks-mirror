@@ -104,7 +104,7 @@ function todayIso() {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
-// Сроки ЕС впереди: мера ещё не действует, идёт переходный период или ждут доклада Еврокомиссии
+// Переходный период ЕС: идёт завершение операций, мера ещё не действует или ждут доклада Еврокомиссии
 // (поле terms — из текста акта, см. app/pipeline/eu833.py). На главном экране их нет —
 // только фильтр в «Ещё разрезы» и строки в карточке банка.
 function euTermsAhead(b) {
@@ -266,14 +266,14 @@ function renderCards() {
   const fCount = (pred) => state.data.banks.filter(pred).length;
   const chips = [
     ["recent30", `${t("cards.recent30")} · ${n}`],
-    ["eu_terms", `${t("cards.eu_terms")} · ${fCount(euTermsAhead)}`],
+    ["eu_terms", `${t("cards.eu_terms")} · ${fCount(euTermsAhead)}`, t("cards.eu_terms_hint")],
     ["foreign_any", `${t("cards.foreign_any")} · ${fCount((b) => b.foreign)}`],
     ["foreign_jp", `${t("cards.foreign_jp")} · ${fCount((b) => b.foreign?.region === "JP")}`],
     ["foreign_cn", `${t("cards.foreign_cn")} · ${fCount((b) => b.foreign?.region === "CN")}`],
     ["foreign_eu", `${t("cards.foreign_eu")} · ${fCount((b) => b.foreign?.region === "EU")}`],
   ];
-  $("more-chips").innerHTML = chips.map(([id, label]) => `
-    <button class="chip ${state.filter === id ? "active" : ""}" data-filter="${id}">${esc(label)}</button>`).join("");
+  $("more-chips").innerHTML = chips.map(([id, label, hint]) => `
+    <button class="chip ${state.filter === id ? "active" : ""}" data-filter="${id}"${hint ? ` title="${esc(hint)}"` : ""}>${esc(label)}</button>`).join("");
 }
 
 /* ── рендер: таблица ────────────────────────────────────── */

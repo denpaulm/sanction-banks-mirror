@@ -16341,11 +16341,7 @@
    "bic": "044525299",
    "capital": 1121576,
    "capital_date": "2026-12-01",
-   "foreign": {
-    "country": "US",
-    "group": "Western Union",
-    "region": "OTHER"
-   },
+   "foreign": null,
    "inn": "7727067410",
    "is_nko": true,
    "lic_type": "Расчетная НКО",
@@ -19844,7 +19840,7 @@
    "capital_date": "2026-12-01",
    "foreign": {
     "country": "IN",
-    "group": "State Bank of India + Canara Bank",
+    "group": "State Bank of India",
     "region": "OTHER"
    },
    "inn": "7744003342",
@@ -34736,7 +34732,7 @@
    "USD": 82.3692,
    "date": "2026-12-01"
   },
-  "generated_at": "2026-12-24T15:10:42+00:00",
+  "generated_at": "2026-12-24T16:02:04+00:00",
   "list_dates": {
    "EU": "FSF 2026-12-16T17:36:34.526+01:00; 833/2014 02014R0833-20261127 + 3 amend.",
    "JP": "2026-11-20",
